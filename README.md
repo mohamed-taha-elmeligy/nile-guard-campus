@@ -128,14 +128,14 @@ Older versions are never overwritten. See the [`versions/`](versions/) folder.
 
 | Name | Role |
 |---|---|
-| Mohamed Taha 1_ | Project lead / topology |
-| Mohamed Adel  2_ | VLANs and trunking |
-| Mahmoud Desouky 3_ | STP and redundancy |
-| Soad 4_ | Routing and branch |
-| _Name 5_ | Security |
-| Mohamed Taha 6_ | Testing |
-| Mohamed Taha 7_ | Documentation |
-| Mohamed Taha 8_ | Branding and presentation |
+| Mohamed Taha | Project lead / topology |
+| Mohamed Adel | VLANs and trunking |
+| Mahmoud Desouky | STP and redundancy |
+| Soad | Routing and branch |
+| _Name | Security |
+| Mohamed Taha | Testing |
+| Mohamed Adel | Documentation |
+| Mahmoud Desouky | Branding and presentation |
 
 _Course: Computer Networks (CCNA oriented). Instructor: ____. Academic year: ____._
 
