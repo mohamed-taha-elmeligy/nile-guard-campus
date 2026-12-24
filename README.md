@@ -132,10 +132,10 @@ Older versions are never overwritten. See the [`versions/`](versions/) folder.
 | Mohamed Adel | VLANs and trunking |
 | Mahmoud Desouky | STP and redundancy |
 | Soad | Routing and branch |
-| _Name | Security |
+| Mahmoud Desouky | Security |
 | Mohamed Taha | Testing |
 | Mohamed Adel | Documentation |
-| Mahmoud Desouky | Branding and presentation |
+| Soad | Branding and presentation |
 
 _Course: Computer Networks (CCNA oriented). Instructor: ____. Academic year: ____._
 
